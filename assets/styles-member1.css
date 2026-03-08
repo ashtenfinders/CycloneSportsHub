@@ -1,1 +1,24 @@
 /* styles-member1.css */
+
+/*
+Common colors
+*/
+:root
+{
+    --cyclone-red: #C8102E;
+    --cyclone-gold: #F1BE48;
+    --page-bg: #f6f7f9;
+
+}
+header
+{
+    background-color: var(--cyclone-red);
+    padding-left: 50px;
+    padding-right: 50px;
+}
+li>span>img
+{
+    height: 50px;
+    width: 50px;
+    
+}
