@@ -132,6 +132,35 @@ main {
     box-shadow: var(--shadow-soft);
 }
 
+.player-card {
+    position: relative;
+}
+
+.player-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.player-card h3 {
+    color: var(--cyclone-red);
+    font-size: 1.3rem;
+    margin-bottom: 0;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.player-image {
+    width: 85px;
+    height: 85px;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 12px;
+    flex-shrink: 0;
+}
+
 .featured-matchup {
     border-left: 8px solid var(--cyclone-gold);
 }

@@ -4,28 +4,32 @@ const players = [
         position: "Quarterback",
         year: "Junior",
         hometown: "Kernersville, North Carolina",
-        stat: "3,361 passing yards"
+        stat: "3,361 passing yards",
+        image: "../assets/images/JaylenRaynor.png"
     },
     {
         name: "Kyle Konrardy",
         position: "Kicker",
         year: "Sophomore",
         hometown: "Dubuque, Iowa",
-        stat: "Season long FG 63 yards"
+        stat: "Season long FG 63 yards",
+        image: "../assets/images/KyleKonrardy.png"
     },
     {
         name: "Cody Jackson",
         position: "Wide Receiver",
         year: "Junior",
         hometown: "Richmond, Texas",
-        stat: "799 receiving yards"
+        stat: "799 receiving yards",
+        image: "../assets/images/CodyJackson.png"
     },
     {
         name: "Isaac Terrell",
         position: "Defensive End",
         year: "Junior",
         hometown: "Lehi, Utah",
-        stat: "7 sacks"
+        stat: "7 sacks",
+        image: "../assets/images/IsaacTerrell.png"
     }
 ];
 
@@ -122,7 +126,10 @@ function renderPlayers() {
 
         playerCard.innerHTML = `
             <div class="player-card h-100">
-                <h3>${player.name}</h3>
+                <div class="player-card-top">
+                    <h3>${player.name}</h3>
+                    <img src="${player.image}" alt="${player.name}" class="player-image">
+                </div>
                 <p><strong>Position:</strong> ${player.position}</p>
                 <p><strong>Year:</strong> ${player.year}</p>
                 <p><strong>Hometown:</strong> ${player.hometown}</p>
