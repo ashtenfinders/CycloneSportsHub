@@ -65,6 +65,10 @@ header {
     flex-shrink: 0;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 .navbar-toggler {
     border: 1px solid white;
 }

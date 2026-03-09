@@ -1,31 +1,31 @@
 const players = [
     {
-        name: "Rocco Becht",
+        name: "Jaylen Raynor",
         position: "Quarterback",
+        year: "Junior",
+        hometown: "Kernersville, North Carolina",
+        stat: "3,361 passing yards"
+    },
+    {
+        name: "Kyle Konrardy",
+        position: "Kicker",
         year: "Sophomore",
-        hometown: "Tampa, Florida",
-        stat: "2,845 passing yards"
+        hometown: "Dubuque, Iowa",
+        stat: "Season long FG 63 yards"
     },
     {
-        name: "Abu Sama III",
-        position: "Running Back",
-        year: "Freshman",
-        hometown: "Des Moines, Iowa",
-        stat: "914 rushing yards"
-    },
-    {
-        name: "Jaylin Noel",
+        name: "Cody Jackson",
         position: "Wide Receiver",
-        year: "Senior",
-        hometown: "Kansas City, Missouri",
-        stat: "978 receiving yards"
+        year: "Junior",
+        hometown: "Richmond, Texas",
+        stat: "799 receiving yards"
     },
     {
-        name: "Beau Freyler",
-        position: "Defensive Back",
-        year: "Senior",
-        hometown: "Centerville, South Dakota",
-        stat: "76 total tackles"
+        name: "Isaac Terrell",
+        position: "Defensive End",
+        year: "Junior",
+        hometown: "Lehi, Utah",
+        stat: "7 sacks"
     }
 ];
 
