@@ -10,6 +10,10 @@
     --shadow-soft: 0 4px 14px rgba(0, 0, 0, 0.08);
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     margin: 0;
     padding: 0;
@@ -34,6 +38,14 @@ header {
     font-weight: 700;
     font-size: 1.5rem;
     text-decoration: none;
+}
+
+.navbar-nav {
+    align-items: center;
+}
+
+.navbar-collapse {
+    align-items: center;
 }
 
 .nav-link {
@@ -65,10 +77,6 @@ header {
     flex-shrink: 0;
 }
 
-html {
-    scroll-behavior: smooth;
-}
-
 .navbar-toggler {
     border: 1px solid white;
 }
@@ -90,7 +98,6 @@ main {
     font-weight: 700;
     margin-bottom: 20px;
 }
-
 
 .football-page {
     min-height: 100vh;
@@ -118,8 +125,7 @@ main {
 .featured-matchup,
 .about-football,
 .stat-card,
-.player-card,
-.schedule-card {
+.player-card {
     background-color: var(--card-bg);
     border-radius: 16px;
     padding: 24px;
@@ -214,7 +220,6 @@ main {
     color: white;
 }
 
-
 .schedule-board {
     background-color: var(--light-gray);
     border-radius: 22px;
@@ -287,11 +292,92 @@ main {
     background-color: var(--light-gray);
 }
 
-.scheduleSection {
-    display: flex;
-    justify-content: center;
+.roster-page {
+    min-height: 100vh;
+    padding-bottom: 40px;
 }
 
+.roster-hero {
+    background: linear-gradient(rgba(200, 16, 46, 0.92), rgba(200, 16, 46, 0.92));
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.roster-hero h1 {
+    font-size: 2.6rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.roster-hero p {
+    font-size: 1.1rem;
+    margin-bottom: 0;
+}
+
+.roster-table-wrapper {
+    width: 100%;
+    background-color: white;
+    border-radius: 18px;
+    box-shadow: var(--shadow-soft);
+    overflow: hidden;
+}
+
+.table-responsive {
+    width: 100%;
+}
+
+.roster-table {
+    width: 100%;
+    margin-bottom: 0;
+    table-layout: auto;
+}
+
+.roster-table thead th {
+    background-color: var(--cyclone-red);
+    color: white;
+    border: none;
+    padding: 16px 14px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.roster-table tbody td {
+    padding: 14px;
+    vertical-align: middle;
+    border-color: #e5e5e5;
+    white-space: nowrap;
+}
+
+.roster-table th,
+.roster-table td {
+    white-space: nowrap;
+}
+
+.roster-table tbody tr:nth-child(even) {
+    background-color: #fafafa;
+}
+
+.roster-table tbody tr:hover {
+    background-color: #fff6db;
+}
+
+.sort-header-btn {
+    background: none;
+    border: none;
+    color: white;
+    font-weight: 700;
+    padding: 0;
+    cursor: pointer;
+}
+
+.sort-header-btn:hover {
+    color: var(--cyclone-gold);
+}
+
+.sort-header-btn.active-sort {
+    color: var(--cyclone-gold);
+}
 
 @media (max-width: 992px) {
     header {
@@ -305,23 +391,25 @@ main {
 }
 
 @media (max-width: 768px) {
-    .football-hero {
+    .football-hero,
+    .roster-hero {
         padding: 60px 15px;
     }
 
-    .football-hero h1 {
+    .football-hero h1,
+    .roster-hero h1 {
         font-size: 2rem;
     }
 
-    .football-hero p {
+    .football-hero p,
+    .roster-hero p {
         font-size: 1rem;
     }
 
     .featured-matchup,
     .about-football,
     .stat-card,
-    .player-card,
-    .schedule-card {
+    .player-card {
         padding: 18px;
     }
 
@@ -353,8 +441,10 @@ main {
         padding: 16px 18px;
     }
 
-    .full-schedule-link {
-        font-size: 1rem;
+    .roster-table thead th,
+    .roster-table tbody td {
+        font-size: 0.9rem;
+        padding: 10px 8px;
     }
 }
 
