@@ -391,6 +391,26 @@ main {
     background-color: #fff6db;
 }
 
+.roster-name-cell {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+}
+
+.roster-player-image {
+    width: 44px;
+    height: 44px;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 10px;
+    flex-shrink: 0;
+}
+
+.roster-name-cell span {
+    white-space: nowrap;
+}
+
 .sort-header-btn {
     background: none;
     border: none;
