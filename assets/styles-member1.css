@@ -33,3 +33,9 @@ header
   background-repeat: no-repeat;
   margin-right: 10px;
 }
+.scheduleSection
+{
+    display: flex;
+    justify-content: center;
+}
+
