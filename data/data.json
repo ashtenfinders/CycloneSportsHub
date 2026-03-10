@@ -270,63 +270,418 @@
     "answer": "The Team Information page includes the authors, bios, and project details for the members who worked on the site."
   }
 ],
-"header" : 
-[
-  
 
-],
-
-"home":
 {
-  "featuredGameVideo" :
-    {
-        "sport": "Men's Basketball",
-        "title": "vs Arizona State",
-        "winOrLoss": "W",
-        "score": "86-65",
-        "date": "March 7th 2026",
-        "youtubeId": "33UVtkkPoCA", 
-        "thumbnail": "https://img.youtube.com/vi/33UVtkkPoCA/0.jpg"
+  "basketball": {
+    "currentPerformance": {
+      "conf": "12-6",
+      "overall": "25-6",
+      "home": "16-1",
+      "away": "5-5",
+      "rank": "7th"
     },
 
-    "upcomingGames" :
-    [
+    "teamStats": {
+      "teamTotalPoints": "81.8",
+      "teamFreeThrow": "68.0%",
+      "teamThreePoint": "38.3%",
+      "teamFieldGoal": "48.8%"
+    },
+
+    "roster": [
+      {
+        "number": 1,
+        "name": "Jamarion Batemon",
+        "position": "G",
+        "height": "6'3\"",
+        "class": "FR",
+        "image": "../assets/images/JamarionBateman.png"
+      },
+      {
+        "number": 23,
+        "name": "Blake Buchanan",
+        "position": "F",
+        "height": "6'10\"",
+        "class": "JR",
+        "image": "../assets/images/BlakeBuchanan.png"
+      },
+      {
+        "number": 0,
+        "name": "Nate Heise",
+        "position": "G",
+        "height": "6'5\"",
+        "class": "SR",
+        "image": "../assets/images/NateHeise.png"
+      },
+      {
+        "number": 5,
+        "name": "Joshua Jefferson",
+        "position": "F",
+        "height": "6'9\"",
+        "class": "SR",
+        "image": "../assets/images/JoshuaJefferson.png"
+      },
+      {
+        "number": 13,
+        "name": "Cade Kelderman",
+        "position": "G",
+        "height": "6'1\"",
+        "class": "JR",
+        "image": "../assets/images/CadeKelderman.png"
+      },
+      {
+        "number": 3,
+        "name": "Tamin Lipsey",
+        "position": "G",
+        "height": "6'1\"",
+        "class": "SR",
+        "image": "../assets/images/TaminLipsey.png"
+      },
+      {
+        "number": 55,
+        "name": "Xzavion Mitchell",
+        "position": "F",
+        "height": "6'6\"",
+        "class": "FR",
+        "image": "../assets/images/XzavionMitchell.png"
+      },
+      {
+        "number": 22,
+        "name": "Milan Momcilovic",
+        "position": "F",
+        "height": "6'8\"",
+        "class": "JR",
+        "image": "../assets/images/Milan.png"
+      },
+      {
+        "number": 4,
+        "name": "Eric Mulder",
+        "position": "F",
+        "height": "6'9\"",
+        "class": "SR",
+        "image": "../assets/images/EricMulder.png"
+      },
+      {
+        "number": 11,
+        "name": "Dominick Nelson",
+        "position": "G",
+        "height": "6'5\"",
+        "class": "SR",
+        "image": "../assets/images/DominickNelson.png"
+      },
+      {
+        "number": 21,
+        "name": "Dominykas Pleta",
+        "position": "F",
+        "height": "6'11\"",
+        "class": "FR",
+        "image": "../assets/images/Pleta.png"
+      },
+      {
+        "number": 7,
+        "name": "Anthony Rise",
+        "position": "G",
+        "height": "6'0\"",
+        "class": "FR",
+        "image": "../assets/images/AnthonyRise.png"
+      },
+      {
+        "number": 27,
+        "name": "Killyan Toure",
+        "position": "G",
+        "height": "6'3\"",
+        "class": "FR",
+        "image": "../assets/images/KillyanToure.png"
+      },
+      {
+        "number": 2,
+        "name": "Mason Williams",
+        "position": "G",
+        "height": "6'5\"",
+        "class": "JR",
+        "image": "../assets/images/MasonWilliams.png"
+      }
+    ],
+
+    "previousGames": [
+      {
+        "marker": "vs",
+        "opponent": "Fairleigh Dickinson",
+        "date": "Nov 3 2025",
+        "result": "W 88-50",
+        "logo": "../assets/images/FDU.png"
+      },
+      {
+        "marker": "vs",
+        "opponent": "Grambling State",
+        "date": "Nov 6 2025",
+        "result": "W 102-62",
+        "logo": "../assets/images/GramblingState.png"
+      },
+      {
+        "marker": "@",
+        "opponent": "Mississippi State",
+        "date": "Nov 10 2025",
+        "result": "W 96-80",
+        "logo": "../assets/images/MississippiState.png"
+      },
+      {
+        "marker": "vs",
+        "opponent": "Stonehill",
+        "date": "Nov 17 2025",
+        "result": "W 96-57",
+        "logo": "../assets/images/stonehill.png"
+      },
+      {
+        "marker": "vs",
+        "opponent": "St. John's",
+        "date": "Nov 24 2025",
+        "result": "W 83-82",
+        "logo": "../assets/images/stjohns.png"
+      },
+      {
+        "marker": "vs",
+        "opponent": "Creighton",
+        "date": "Nov 25 2025",
+        "result": "W 78-60",
+        "logo": "../assets/images/creighton.png"
+      },
+      {
+        "marker": "vs",
+        "opponent": "Syracuse",
+        "date": "Nov 26 2025",
+        "result": "W 95-64",
+        "logo": "../assets/images/syracuse.png"
+      },
+      {
+        "marker": "vs",
+        "opponent": "Alcorn State",
+        "date": "Dec 3 2025",
+        "result": "W 132-68",
+        "logo": "../assets/images/alcornstate.png"
+      },
+      {
+        "marker": "@",
+        "opponent": "Purdue",
+        "date": "Dec 6 2025",
+        "result": "W 81-58",
+        "logo": "../assets/images/purdue.png"
+      },
+      {
+        "marker": "vs",
+        "opponent": "Iowa",
+        "date": "Dec 11 2025",
+        "result": "W 66-62",
+        "logo": "../assets/images/IOWA.png"
+      },
+      {
+        "marker": "vs",
+        "opponent": "Eastern Illinois",
+        "date": "Dec 14 2025",
+        "result": "W 78-53",
+        "logo": "../assets/images/eastillinois.svg"
+      },
+      {
+        "marker": "vs",
+        "opponent": "Long Beach State",
+        "date": "Dec 21 2025",
+        "result": "W 91-60",
+        "logo": "../assets/images/longbeach.svg"
+      },
+      {
+        "marker": "vs",
+        "opponent": "Houston Christian",
+        "date": "Dec 29 2025",
+        "result": "W 89-61",
+        "logo": "../assets/images/houstonch.png"
+      },
+      {
+        "marker": "vs",
+        "opponent": "West Virginia",
+        "date": "Jan 2 2026",
+        "result": "W 80-59",
+        "logo": "../assets/images/westvirgina.png"
+      },
+      {
+        "marker": "@",
+        "opponent": "Baylor",
+        "date": "Jan 7 2026",
+        "result": "W 70-60",
+        "logo": "../assets/images/Baylor.png"
+      },
+      {
+        "marker": "vs",
+        "opponent": "Oklahoma State",
+        "date": "Jan 10 2026",
+        "result": "W 83-71",
+        "logo": "../assets/images/OklahomaState.png"
+      },
+      {
+        "marker": "@",
+        "opponent": "Kansas",
+        "date": "Jan 13 2026",
+        "result": "L 63-84",
+        "logo": "../assets/images/kansas.png"
+      },
+      {
+        "marker": "@",
+        "opponent": "Cincinnati",
+        "date": "Jan 17 2026",
+        "result": "L 70-79",
+        "logo": "../assets/images/cincinatti.png"
+      },
+      {
+        "marker": "vs",
+        "opponent": "UCF",
+        "date": "Jan 20 2026",
+        "result": "W 87-57",
+        "logo": "../assets/images/UCF.svg"
+      },
+      {
+        "marker": "@",
+        "opponent": "Oklahoma State",
+        "date": "Jan 24 2026",
+        "result": "W 84-71",
+        "logo": "../assets/images/OklahomaState.png"
+      },
+      {
+        "marker": "vs",
+        "opponent": "Colorado",
+        "date": "Jan 29 2026",
+        "result": "W 97-67",
+        "logo": "../assets/images/colorado.svg"
+      },
+      {
+        "marker": "@",
+        "opponent": "Kansas State",
+        "date": "Feb 1 2026",
+        "result": "W 95-61",
+        "logo": "../assets/images/KansasState.png"
+      },
+      {
+        "marker": "vs",
+        "opponent": "Baylor",
+        "date": "Feb 7 2026",
+        "result": "W 72-69",
+        "logo": "../assets/images/Baylor.png"
+      },
+      {
+        "marker": "@",
+        "opponent": "TCU",
+        "date": "Feb 10 2026",
+        "result": "L 55-62",
+        "logo": "../assets/images/tcu.png"
+      },
+      {
+        "marker": "vs",
+        "opponent": "Kansas",
+        "date": "Feb 14 2026",
+        "result": "W 74-56",
+        "logo": "../assets/images/kansas.png"
+      },
+      {
+        "marker": "vs",
+        "opponent": "Houston",
+        "date": "Feb 16 2026",
+        "result": "W 70-67",
+        "logo": "../assets/images/houston.png"
+      },
+      {
+        "marker": "@",
+        "opponent": "BYU",
+        "date": "Feb 21 2026",
+        "result": "L 69-79",
+        "logo": "../assets/images/BYU.png"
+      },
+      {
+        "marker": "@",
+        "opponent": "Utah",
+        "date": "Feb 24 2026",
+        "result": "TBD",
+        "logo": "../assets/images/UTAH.svg"
+      },
+      {
+        "marker": "vs",
+        "opponent": "Texas Tech",
+        "date": "Feb 28 2026",
+        "result": "L 73-82",
+        "logo": "../assets/images/texastech.png"
+      },
+      {
+        "marker": "@",
+        "opponent": "Arizona",
+        "date": "March 2 2026",
+        "result": "L 57-73",
+        "logo": "../assets/images/Arizona.png"
+      },
+      {
+        "marker": "vs",
+        "opponent": "Arizona State",
+        "date": "March 7 2026",
+        "result": "W 86-65",
+        "logo": "../assets/images/arizonastate.png"
+      }
+    ],
+
+    "upcomingGames": [
+      {
+        "marker": "vs",
+        "opponent": "TBD",
+        "date": "March 11th 2026",
+        "logo": "../assets/images/icons/FAQ-icon.svg"
+      }
+    ]
+  },
+
+  "header": [],
+
+  "home": {
+    "featuredGameVideo": {
+      "sport": "Men's Basketball",
+      "title": "vs Arizona State",
+      "winOrLoss": "W",
+      "score": "86-65",
+      "date": "March 7th 2026",
+      "youtubeId": "33UVtkkPoCA",
+      "thumbnail": "https://img.youtube.com/vi/33UVtkkPoCA/0.jpg"
+    },
+
+    "upcomingGames": [
       {
         "sport": "Men's Basketball",
         "marker": "vs",
         "opponent": "TBD",
         "date": "March 11th 2026",
-        "logo": "./assets/images/icons/FAQ-icon.svg" ,
-        "alt" : "TBD icon"
+        "logo": "./assets/images/icons/FAQ-icon.svg",
+        "alt": "TBD icon"
       }
-
     ],
 
-    "sports" :
-
-    
-      [
-    { "id": "mbasketball","name": "Men's Basketball", "valid": true , "image": "./assets/images/MensBasketball.jpg"},
-    { "id": "football","name": "Men's Football", "valid": true , "image":"./assets/images/Football.jpg"},
-    { "id": "wrestling","name": "Men's Wrestling", "valid": false,  "image":"./assets/images/Wrestling.jpg"},
-    { "id": "wbasketball","name": "Women's Basketball", "valid": false , "image": "./assets/images/WomensBasketball.jpg"}
-    
-   
-
+    "sports": [
+      {
+        "id": "mbasketball",
+        "name": "Men's Basketball",
+        "valid": true,
+        "image": "./assets/images/MensBasketball.jpg"
+      },
+      {
+        "id": "football",
+        "name": "Men's Football",
+        "valid": true,
+        "image": "./assets/images/Football.jpg"
+      },
+      {
+        "id": "wrestling",
+        "name": "Men's Wrestling",
+        "valid": false,
+        "image": "./assets/images/Wrestling.jpg"
+      },
+      {
+        "id": "wbasketball",
+        "name": "Women's Basketball",
+        "valid": false,
+        "image": "./assets/images/WomensBasketball.jpg"
+      }
     ]
-
-
-
-
-
-}
-
-
-
-
-
-
-
-
-
+  }
 }
