@@ -2,6 +2,7 @@
 const dataPath = "../data/data.json";
 let currentPerformance = "";
 let teamStats = "";
+let roster = [];
 
 async function loadBasketballData() {
     try {
@@ -9,11 +10,13 @@ async function loadBasketballData() {
         const data = await response.json();
         currentPerformance = data.basketball.currentPerformance;
         teamStats = data.basketball.teamStats;
+        roster = data.basketball.roster;
 
 
         
 
         renderCurrentPerformance();
+        renderRoster();
 
         
     } catch (error) {
@@ -78,23 +81,28 @@ function renderRoster()
     const playerContainer = document.getElementById("playerContainer");
     playerContainer.innerHTML = "";
 
-    featuredPlayers.forEach((player) => {
+    roster.forEach((player) => {
         const playerCard = document.createElement("div");
         playerCard.className = "col-md-6 col-lg-3";
         playerCard.innerHTML =
         `
         <div class = "player-card h-100">
-                <div class="player-card h-100">
+                <div class="player-card-100">
                 <div class="player-card-top">
                     <h3>${player.name}</h3>
                     <img src="${player.image}" alt="${player.name}" class="player-image">
                 </div>
-                <p><strong>Number: </strong> ${player.year}</p>
-                <p><strong>Year:</strong> ${player.year}</p>
+                <p><strong>Number: </strong> ${player.number}</p>
+                <p><strong>Year:</strong> ${player.class}</p>
                 <p><strong>Position:</strong> ${player.position}</p>
-                <p><strong>Height:</strong> ${player.year}</p>
+                <p><strong>Height:</strong> ${player.height}</p>
+            </div>
+            </div>
         
         `;
+
+        playerContainer.appendChild(playerCard);
+
 
 
 
@@ -103,6 +111,7 @@ function renderRoster()
 }
 document.addEventListener("DOMContentLoaded", () => {
     loadBasketballData();
+    renderRoster();
 
     
 });

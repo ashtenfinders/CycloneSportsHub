@@ -300,98 +300,112 @@
       "name": "Jamarion Batemon",
       "position": "G",
       "height": "6'3\"",
-      "class": "FR"
+      "class": "FR",
+      "image":"../assets/images/JamarionBateman.png"
     },
     {
       "number": 23,
       "name": "Blake Buchanan",
       "position": "F",
       "height": "6'10\"",
-      "class": "JR"
+      "class": "JR",
+       "image":"../assets/images/BlakeBuchanan.png"
     },
     {
       "number": 0,
       "name": "Nate Heise",
       "position": "G",
       "height": "6'5\"",
-      "class": "SR"
+      "class": "SR",
+       "image":"../assets/images/NateHeise.png"
     },
     {
       "number": 5,
       "name": "Joshua Jefferson",
       "position": "F",
       "height": "6'9\"",
-      "class": "SR"
+      "class": "SR",
+       "image":"../assets/images/JoshuaJefferson.png"
     },
     {
       "number": 13,
       "name": "Cade Kelderman",
       "position": "G",
       "height": "6'1\"",
-      "class": "JR"
+      "class": "JR",
+       "image":"../assets/images/CadeKelderman.png"
     },
     {
       "number": 3,
       "name": "Tamin Lipsey",
       "position": "G",
       "height": "6'1\"",
-      "class": "SR"
+      "class": "SR",
+       "image":"../assets/images/TaminLipsey.png"
     },
     {
       "number": 55,
       "name": "Xzavion Mitchell",
       "position": "F",
       "height": "6'6\"",
-      "class": "FR"
+      "class": "FR",
+       "image":"../assets/images/XzavionMitchell.png"
     },
     {
       "number": 22,
       "name": "Milan Momcilovic",
       "position": "F",
       "height": "6'8\"",
-      "class": "JR"
+      "class": "JR",
+       "image":"../assets/images/Milan.png"
     },
     {
       "number": 4,
       "name": "Eric Mulder",
       "position": "F",
       "height": "6'9\"",
-      "class": "SR"
+      "class": "SR",
+       "image":"../assets/images/EricMulder.png"
     },
     {
       "number": 11,
       "name": "Dominick Nelson",
       "position": "G",
       "height": "6'5\"",
-      "class": "SR"
+      "class": "SR",
+       "image":"../assets/images/DominickNelson.png"
     },
     {
       "number": 21,
       "name": "Dominykas Pleta",
       "position": "F",
       "height": "6'11\"",
-      "class": "FR"
+      "class": "FR",
+       "image":"../assets/images/Pleta.png"
     },
     {
       "number": 7,
       "name": "Anthony Rise",
       "position": "G",
       "height": "6'0\"",
-      "class": "FR"
+      "class": "FR",
+       "image":"../assets/images/AnthonyRise.png"
     },
     {
       "number": 27,
       "name": "Killyan Toure",
       "position": "G",
       "height": "6'3\"",
-      "class": "FR"
+      "class": "FR",
+       "image":"../assets/images/KillyanToure.png"
     },
     {
       "number": 2,
       "name": "Mason Williams",
       "position": "G",
       "height": "6'5\"",
-      "class": "JR"
+      "class": "JR",
+       "image":"../assets/images/MasonWilliams.png"
       
     }
 

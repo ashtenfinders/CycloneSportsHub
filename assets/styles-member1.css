@@ -148,20 +148,28 @@ main {
     text-align: center;
 }
 
-.stat-card h3 {
+.stat-card h3 , .player-card h3{
     color: var(--cyclone-red);
     font-size: 2rem;
     font-weight: 700;
     margin-bottom: 8px;
 }
 
-.stat-card p {
+.stat-card p{
     margin: 0;
     font-weight: 600;
     color: var(--text-dark);
 }
-.stat-card:hover h3
+.stat-card:hover h3, .player-card:hover h3
 {
     color: var(--cyclone-gold);
 }
+.player-image
+{
+    height: 100px;
+    margin-bottom: 15px;
+
+    
+}
+
 
