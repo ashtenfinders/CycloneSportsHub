@@ -657,31 +657,40 @@
       }
     ],
 
-    "sports": [
-      {
-        "id": "mbasketball",
-        "name": "Men's Basketball",
-        "valid": true,
-        "image": "./assets/images/MensBasketball.jpg"
-      },
-      {
-        "id": "football",
-        "name": "Men's Football",
-        "valid": true,
-        "image": "./assets/images/Football.jpg"
-      },
-      {
-        "id": "wrestling",
-        "name": "Men's Wrestling",
-        "valid": false,
-        "image": "./assets/images/Wrestling.jpg"
-      },
-      {
-        "id": "wbasketball",
-        "name": "Women's Basketball",
-        "valid": false,
-        "image": "./assets/images/WomensBasketball.jpg"
-      }
+    "sports" :
+
+    
+      [
+    { "id": "mbasketball","name": "Men's Basketball", "valid": true , "image": "./assets/images/MensBasketball.jpg"},
+    { "id": "football","name": "Men's Football", "valid": true , "image":"./assets/images/Football.jpg"},
+    { "id": "wrestling","name": "Men's Wrestling", "valid": false,  "image":"./assets/images/Wrestling.jpg"},
+    { "id": "wbasketball","name": "Women's Basketball", "valid": false , "image": "./assets/images/WomensBasketball.jpg"}
+    
+   
+
     ]
+
+
+
+
+
+}
+
+
+
+
+
+
+  },
+  {
+    "name": "John Malloy",
+    "description": "Hello I am John. I attend Iowa State University and am a programmer. As you can see I also like Golf.",
+    "email": "jpmalloy@iastate.edu",
+    "photo":"../assets/images/team-john.jpg"
   }
+
+
+]
+
+
 }
