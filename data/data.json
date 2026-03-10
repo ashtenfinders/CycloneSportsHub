@@ -271,7 +271,7 @@
   }
 ],
 
-{
+
   "basketball": {
     "currentPerformance": {
       "conf": "12-6",
@@ -674,11 +674,16 @@
 
 
 
-}
+},
 
 
-
-
+"authors":
+[
+  {
+    "name":"Ashten Finders",
+    "description": "Hello, I am Ashten. I am a student at Iowa State University studying Computer Science. I plan to graduate next year in 2027.",
+    "email": "afinders@iastate.edu",
+    "photo": "../assets/images/team-ashten.jpg"
 
 
   },
