@@ -300,6 +300,19 @@
         "alt" : "TBD icon"
       }
 
+    ],
+
+    "sports" :
+
+    
+      [
+    { "name": "Men's Basketball", "valid": true , "image": "./assets/images/MensBasketball.jpg"},
+    { "name": "Men's Football", "valid": true , "image":"./assets/images/Football.jpg"},
+    { "name": "Men's Wrestling", "valid": false,  "image":"./assets/images/Wrestling.jpg"},
+    { "name": "Women's Basketball", "valid": false , "image": "./assets/images/WomensBasketball.jpg"}
+    
+   
+
     ]
 
 

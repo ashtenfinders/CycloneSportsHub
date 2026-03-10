@@ -4,6 +4,7 @@ const dataPath = "data/data.json";
 
 let featuredVideo = "";
 let upcomingGames = [];
+let sports = [];
 
 async function loadHomePageData() {
     try {
@@ -11,6 +12,7 @@ async function loadHomePageData() {
         const data = await response.json();
         featuredVideo = data.home.featuredGameVideo;
         upcomingGames = data.home.upcomingGames;
+        sports = data.home.sports;
 
 
 
@@ -19,6 +21,7 @@ async function loadHomePageData() {
 
         renderVideo();
         renderUpcomingGames();
+        renderSports();
     } catch (error) {
         console.error("Error loading home page data:", error);
     }
@@ -79,6 +82,34 @@ function renderUpcomingGames()
 
     
 
+
+
+}
+
+function renderSports()
+{
+    const sportContainer = document.getElementById("sportsContainer");
+    sportContainer.innerHTML = "";
+
+    sports.forEach((sport)=>
+    {
+        const sportCard = document.createElement("button");
+        sportCard.className = "card-button h-100 col-md-6 col-lg-3";
+        sportCard.style.background = `linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.4)),url('${sport.image}')`;
+        sportCard.style.backgroundSize = "cover";
+        sportCard.style.backgroundPosition = "center";
+        sportCard.style.backgroundRepeat = "no-repeat";
+        sportCard.innerHTML = 
+        `
+        <div class="sport-card" );"
+        \>
+        <h2>${sport.name}</h2>   
+        </div>
+        `;
+
+        sportContainer.appendChild(sportCard);
+
+    })
 
 
 }
