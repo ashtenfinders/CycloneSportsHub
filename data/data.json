@@ -280,11 +280,30 @@
 {
   "featuredGameVideo" :
     {
-        "title": "Game Of The Week",
+        "sport": "Men's Basketball",
+        "title": "vs Arizona State",
+        "winOrLoss": "W",
+        "score": "86-65",
         "date": "March 7th 2026",
         "youtubeId": "33UVtkkPoCA", 
         "thumbnail": "https://img.youtube.com/vi/33UVtkkPoCA/0.jpg"
-    }
+    },
+
+    "upcomingGames" :
+    [
+      {
+        "sport": "Men's Basketball",
+        "marker": "vs",
+        "opponent": "TBD",
+        "date": "March 11th 2026",
+        "logo": "./assets/images/icons/FAQ-icon.svg" ,
+        "alt" : "TBD icon"
+      }
+
+    ]
+
+
+
 
 
 }

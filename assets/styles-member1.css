@@ -119,9 +119,34 @@ main {
     margin-bottom: 0;
 }
 
-#carouselRecentGames, #carouselFeaturedGames
+#carouselRecentGames, #video-container
 {
     margin-top: 50px;
 }
+#video-container, #recentGame
+{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    
+}
+.carousel-item, #video-container
+{
+    background-color: var(--card-bg);
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: var(--shadow-soft);
+    color: var(--text-dark);
+
+}
+.carousel-control-prev,
+.carousel-control-next {
+    background: rgba(0,0,0,0.4);
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    top: 40%;
+}
+
 
 
