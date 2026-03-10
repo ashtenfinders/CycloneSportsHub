@@ -326,7 +326,16 @@
 
 
 
+  },
+  {
+    "name": "John Malloy",
+    "description": "Hello I am John. I attend Iowa State University and am a programmer. As you can see I also like Golf.",
+    "email": "jpmalloy@iastate.edu",
+    "photo":"../assets/images/team-john.jpg"
+  }
 
+
+]
 
 
 }
