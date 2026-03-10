@@ -1,1 +1,606 @@
-/* styles-member2.css */
+:root {
+    --cyclone-red: #C8102E;
+    --cyclone-gold: #F1BE48;
+    --page-bg: #f6f7f9;
+    --card-bg: #ffffff;
+    --light-gray: #ececec;
+    --border-gray: #d4d4d4;
+    --text-dark: #2b2b2b;
+    --text-muted: #555555;
+    --shadow-soft: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--page-bg);
+    color: var(--text-dark);
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background-color: var(--cyclone-red);
+    padding-left: 50px;
+    padding-right: 50px;
+}
+
+.navbar {
+    padding-top: 12px;
+    padding-bottom: 12px;
+}
+
+.navbar-brand {
+    color: white !important;
+    font-weight: 700;
+    font-size: 1.5rem;
+    text-decoration: none;
+}
+
+.navbar-nav {
+    align-items: center;
+}
+
+.navbar-collapse {
+    align-items: center;
+}
+
+.nav-link {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: white !important;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.nav-link:hover {
+    color: var(--cyclone-gold) !important;
+}
+
+.nav-link.active {
+    font-weight: 700;
+    border-bottom: 2px solid var(--cyclone-gold);
+}
+
+.icon {
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-right: 10px;
+    flex-shrink: 0;
+}
+
+.navbar-toggler {
+    border: 1px solid white;
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+
+.navbar-toggler-icon {
+    filter: brightness(0) invert(1);
+}
+
+main {
+    min-height: 100vh;
+}
+
+.section-title {
+    color: var(--cyclone-red);
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.football-page {
+    min-height: 100vh;
+    padding-bottom: 40px;
+}
+
+.football-hero {
+    background: linear-gradient(rgba(200, 16, 46, 0.92), rgba(200, 16, 46, 0.92));
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.football-hero h1 {
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.football-hero p {
+    font-size: 1.1rem;
+    margin-bottom: 0;
+}
+
+.featured-matchup,
+.about-football,
+.stat-card,
+.player-card {
+    background-color: var(--card-bg);
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: var(--shadow-soft);
+}
+
+.player-card {
+    position: relative;
+}
+
+.player-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.player-card h3 {
+    color: var(--cyclone-red);
+    font-size: 1.3rem;
+    margin-bottom: 0;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.player-image {
+    width: 85px;
+    height: 85px;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 12px;
+    flex-shrink: 0;
+}
+
+.featured-matchup {
+    border-left: 8px solid var(--cyclone-gold);
+}
+
+.featured-matchup h2,
+.about-football h2 {
+    color: var(--cyclone-red);
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.featured-matchup h3 {
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.about-football p,
+.featured-matchup p {
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+
+.featured-label {
+    color: var(--cyclone-gold);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.stat-card {
+    text-align: center;
+}
+
+.stat-card h3 {
+    color: var(--cyclone-red);
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.stat-card p {
+    margin: 0;
+    font-weight: 600;
+    color: var(--text-dark);
+}
+
+.player-card h3 {
+    color: var(--cyclone-red);
+    font-size: 1.3rem;
+    margin-bottom: 12px;
+    font-weight: 700;
+}
+
+.player-card p {
+    margin-bottom: 8px;
+    color: var(--text-dark);
+    line-height: 1.5;
+}
+
+.custom-btn {
+    background-color: var(--cyclone-red);
+    color: white;
+    border: none;
+    font-weight: 600;
+    padding: 10px 18px;
+    border-radius: 8px;
+}
+
+.custom-btn:hover {
+    background-color: #a30d25;
+    color: white;
+}
+
+.custom-btn-outline {
+    background-color: white;
+    color: var(--cyclone-red);
+    border: 2px solid var(--cyclone-red);
+    font-weight: 600;
+    padding: 10px 18px;
+    border-radius: 8px;
+}
+
+.custom-btn-outline:hover {
+    background-color: var(--cyclone-red);
+    color: white;
+}
+
+.schedule-board {
+    background-color: var(--light-gray);
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: var(--shadow-soft);
+}
+
+.schedule-board-header {
+    padding: 18px 24px;
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: #222;
+    border-bottom: 1px solid var(--border-gray);
+    background-color: var(--light-gray);
+}
+
+.schedule-row {
+    display: grid;
+    grid-template-columns: 60px 1fr 110px;
+    align-items: center;
+    gap: 12px;
+    padding: 18px 24px;
+    border-bottom: 1px solid var(--border-gray);
+    background-color: var(--light-gray);
+}
+
+.schedule-marker {
+    font-size: 1.7rem;
+    font-weight: 800;
+    color: #333;
+    text-transform: uppercase;
+}
+
+.schedule-team-block {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    min-width: 0;
+}
+
+.schedule-logo {
+    width: 38px;
+    height: 38px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.schedule-opponent {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    line-height: 1.2;
+}
+
+.schedule-date {
+    text-align: right;
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #3a3a3a;
+}
+
+.bye-week .schedule-opponent {
+    color: var(--cyclone-red);
+    text-transform: uppercase;
+}
+
+.schedule-footer {
+    text-align: center;
+    padding: 18px;
+    background-color: var(--light-gray);
+}
+
+.roster-page {
+    min-height: 100vh;
+    padding-bottom: 40px;
+}
+
+.roster-hero {
+    background: linear-gradient(rgba(200, 16, 46, 0.92), rgba(200, 16, 46, 0.92));
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.roster-hero h1 {
+    font-size: 2.6rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.roster-hero p {
+    font-size: 1.1rem;
+    margin-bottom: 0;
+}
+
+.roster-table-wrapper {
+    width: 100%;
+    background-color: white;
+    border-radius: 18px;
+    box-shadow: var(--shadow-soft);
+    overflow: hidden;
+}
+
+.table-responsive {
+    width: 100%;
+}
+
+.roster-table {
+    width: 100%;
+    margin-bottom: 0;
+    table-layout: auto;
+}
+
+.roster-table thead th {
+    background-color: var(--cyclone-red);
+    color: white;
+    border: none;
+    padding: 16px 14px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.roster-table tbody td {
+    padding: 14px;
+    vertical-align: middle;
+    border-color: #e5e5e5;
+    white-space: nowrap;
+}
+
+.roster-table th,
+.roster-table td {
+    white-space: nowrap;
+}
+
+.roster-table tbody tr:nth-child(even) {
+    background-color: #fafafa;
+}
+
+.roster-table tbody tr:hover {
+    background-color: #fff6db;
+}
+
+.roster-name-cell {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+}
+
+.roster-player-image {
+    width: 44px;
+    height: 44px;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 10px;
+    flex-shrink: 0;
+}
+
+.roster-name-cell span {
+    white-space: nowrap;
+}
+
+.sort-header-btn {
+    background: none;
+    border: none;
+    color: white;
+    font-weight: 700;
+    padding: 0;
+    cursor: pointer;
+}
+
+.sort-header-btn:hover {
+    color: var(--cyclone-gold);
+}
+
+.sort-header-btn.active-sort {
+    color: var(--cyclone-gold);
+}
+
+@media (max-width: 992px) {
+    header {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .nav-link.active {
+        border-bottom: none;
+    }
+}
+
+@media (max-width: 768px) {
+    .football-hero,
+    .roster-hero {
+        padding: 60px 15px;
+    }
+
+    .football-hero h1,
+    .roster-hero h1 {
+        font-size: 2rem;
+    }
+
+    .football-hero p,
+    .roster-hero p {
+        font-size: 1rem;
+    }
+
+    .featured-matchup,
+    .about-football,
+    .stat-card,
+    .player-card {
+        padding: 18px;
+    }
+
+    .schedule-row {
+        grid-template-columns: 42px 1fr 78px;
+        padding: 16px 16px;
+        gap: 10px;
+    }
+
+    .schedule-marker {
+        font-size: 1.3rem;
+    }
+
+    .schedule-logo {
+        width: 30px;
+        height: 30px;
+    }
+
+    .schedule-opponent {
+        font-size: 1rem;
+    }
+
+    .schedule-date {
+        font-size: 0.85rem;
+    }
+
+    .schedule-board-header {
+        font-size: 1.2rem;
+        padding: 16px 18px;
+    }
+
+    .roster-table thead th,
+    .roster-table tbody td {
+        font-size: 0.9rem;
+        padding: 10px 8px;
+    }
+}
+
+@media (max-width: 576px) {
+    .schedule-row {
+        grid-template-columns: 34px 1fr 68px;
+        padding: 14px 12px;
+        gap: 8px;
+    }
+
+    .schedule-marker {
+        font-size: 1.1rem;
+    }
+
+    .schedule-logo {
+        width: 24px;
+        height: 24px;
+    }
+
+    .schedule-opponent {
+        font-size: 0.95rem;
+    }
+
+    .schedule-date {
+        font-size: 0.8rem;
+    }
+
+    .player-card h3 {
+        font-size: 1.15rem;
+    }
+
+    .stat-card h3 {
+        font-size: 1.7rem;
+    }
+}
+
+.faq-page {
+    min-height: 100vh;
+    padding-bottom: 40px;
+}
+
+.faq-hero {
+    background: linear-gradient(rgba(200, 16, 46, 0.92), rgba(200, 16, 46, 0.92));
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.faq-hero h1 {
+    font-size: 2.6rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.faq-hero p {
+    font-size: 1.1rem;
+    margin-bottom: 0;
+}
+
+.faq-wrapper {
+    background-color: white;
+    border-radius: 18px;
+    box-shadow: var(--shadow-soft);
+    padding: 24px;
+}
+
+.faq-item {
+    border: none;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.faq-item:last-child {
+    border-bottom: none;
+}
+
+.accordion-button {
+    font-weight: 700;
+    color: var(--cyclone-red);
+    background-color: white;
+    box-shadow: none !important;
+}
+
+.accordion-button:not(.collapsed) {
+    color: var(--cyclone-red);
+    background-color: #fff8e7;
+}
+
+.accordion-body {
+    color: var(--text-dark);
+    line-height: 1.6;
+    background-color: white;
+}
+
+@media (max-width: 768px) {
+    .faq-hero {
+        padding: 60px 15px;
+    }
+
+    .faq-hero h1 {
+        font-size: 2rem;
+    }
+
+    .faq-hero p {
+        font-size: 1rem;
+    }
+
+    .faq-wrapper {
+        padding: 16px;
+    }
+}

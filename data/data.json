@@ -1,3 +1,36 @@
 {
-  "content_in_this_file": to_be_replaced
+"faq": [
+  {
+    "question": "What is Cyclone Sports Hub?",
+    "answer": "Cyclone Sports Hub is a website built by Iowa State fans for Iowa State fans. We hope our visitors can easily keep up with iowa state athletics starting with basketball and football."
+  },
+  {
+    "question": "What can I find on the football page?",
+    "answer": "The football page currently includes a featured matchup, team overview, key season stats, featured players, as well as an upcoming schedule section."
+  },
+  {
+    "question": "How do I view the full football roster?",
+    "answer": "The easiest way to access the full football roster is by clicking the View Full Roster button on the football page to open the roster page."
+  },
+  {
+    "question": "Can I sort the roster?",
+    "answer": "Yes. Currently The roster page allows users to sort players by last name, position, and year by clicking the table headers."
+  },
+  {
+    "question": "How often will this website be updated?",
+    "answer": "We hope to maintain the website weekly keeping up with the most recent games or events."
+  },
+  {
+    "question": "Does the schedule show every game at once?",
+    "answer": "The football page first shows a smaller set of games, and you can click the See More button to expand the full schedule."
+  },
+  {
+    "question": "What inspired us to make this website?",
+    "answer": "Both Ashten and John are passionate fans of Iowa State and we wanted a easier way to keep up with what was going on, so we worked together in order to make this website."
+  },
+  {
+    "question": "Who made this website?",
+    "answer": "The Team Information page includes the authors, bios, and project details for the members who worked on the site."
+  }
+]
 }
