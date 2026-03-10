@@ -38,23 +38,27 @@
       {
         "marker": "vs",
         "opponent": "SE Missouri",
+        "time": "TBA",
         "date": "Sept. 5",
         "logo": "../assets/images/SEMO.webp"
       },
       {
         "marker": "@",
         "opponent": "Iowa",
+        "time": "TBA",
         "date": "Sept. 12",
         "logo": "../assets/images/IOWA.png"
       },
       {
         "marker": "vs",
         "opponent": "Bowling Green",
+        "time": "TBA",
         "date": "Sept. 19",
         "logo": "../assets/images/BowlingGreen.svg"
       },
       {
         "marker": "vs",
+        "time": "TBA",
         "opponent": "Utah",
         "date": "Sept. 26",
         "logo": "../assets/images/UTAH.svg"
@@ -62,54 +66,63 @@
       {
         "marker": "vs",
         "opponent": "West Virginia",
+        "time": "TBA",
         "date": "Oct. 3",
         "logo": "../assets/images/WestVirginia.svg"
       },
       {
         "marker": "@",
         "opponent": "BYU",
+        "time": "TBA",
         "date": "Oct. 10",
         "logo": "../assets/images/BYU.png"
       },
       {
         "marker": "",
         "opponent": "Bye",
+        "time": "TBA",
         "date": "Oct. 17",
         "logo": ""
       },
       {
         "marker": "@",
         "opponent": "Arizona",
+        "time": "TBA",
         "date": "Oct. 24",
         "logo": "../assets/images/Arizona.png"
       },
       {
         "marker": "vs",
         "opponent": "Oklahoma State",
+        "time": "TBA",
         "date": "Oct. 31",
         "logo": "../assets/images/OklahomaState.png"
       },
       {
         "marker": "@",
         "opponent": "Baylor",
+        "time": "TBA",
         "date": "Nov. 7",
         "logo": "../assets/images/Baylor.png"
       },
       {
         "marker": "vs",
         "opponent": "Cincinnati",
+        "time": "TBA",
         "date": "Nov. 14",
         "logo": "../assets/images/cincinatti.png"
       },
       {
         "marker": "@",
         "opponent": "UCF",
+        "time": "TBA",
         "date": "Nov. 21",
         "logo": "../assets/images/UCF.svg"
       },
       {
         "marker": "vs",
         "opponent": "Kansas State",
+        "time": "TBA",
         "date": "Nov. 28",
         "logo": "../assets/images/KansasState.png"
       }
