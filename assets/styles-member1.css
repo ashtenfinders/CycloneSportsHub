@@ -148,7 +148,7 @@ main {
     text-align: center;
 }
 
-.stat-card h3 , .player-card h3{
+.stat-card h3 , .player-card h3, .schedule h2{
     color: var(--cyclone-red);
     font-size: 2rem;
     font-weight: 700;
@@ -180,5 +180,6 @@ main {
     box-shadow: var(--shadow-soft);
 
 }
+
 
 

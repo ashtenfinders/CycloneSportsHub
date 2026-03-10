@@ -488,7 +488,7 @@
       "opponent": "Eastern Illinois",
       "date": "Dec 14 2025",
       "result": "W 78-53",
-      "logo": "../assets/imageseastillinois.svg"
+      "logo": "../assets/images/eastillinois.svg"
     },
     {
       "marker": "vs",
@@ -509,7 +509,7 @@
       "opponent": "West Virginia",
       "date": "Jan 2 2026",
       "result": "W 80-59",
-      "logo": "../assets/images/westvirginia.png"
+      "logo": "../assets/images/westvirgina.png"
     },
     {
       "marker": "@",
@@ -637,7 +637,7 @@
       "marker": "vs",
       "opponent": "TBD",
       "date": "March 11th 2026",
-      "logo": "./assets/images/icons/FAQ-icon.svg"
+      "logo": "../assets/images/icons/FAQ-icon.svg"
     }
   ]
 

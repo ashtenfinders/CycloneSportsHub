@@ -3,6 +3,8 @@ const dataPath = "../data/data.json";
 let currentPerformance = "";
 let teamStats = "";
 let roster = [];
+let previousGames = [];
+let upcomingGames = [];
 
 async function loadBasketballData() {
     try {
@@ -11,12 +13,16 @@ async function loadBasketballData() {
         currentPerformance = data.basketball.currentPerformance;
         teamStats = data.basketball.teamStats;
         roster = data.basketball.roster;
+        previousGames = data.basketball.previousGames;
+        upcomingGames = data.basketball.upcomingGames;
 
 
         
 
         renderCurrentPerformance();
         renderRoster();
+        renderPreviousGames();
+        renderUpcomingGames();
 
         
     } catch (error) {
@@ -102,16 +108,106 @@ function renderRoster()
         `;
 
         playerContainer.appendChild(playerCard);
-
-
-
-
     
     });
 }
+function renderUpcomingGames()
+{
+    const carousel = document.querySelector("#carouselUpcomingGames .carousel-inner");
+    carousel.innerHTML = "";
+    let count =0;
+    upcomingGames.forEach(game=>
+    {
+        const card = document.createElement("div");
+        if (count === 0)
+        {
+             card.className = "carousel-item active";
+
+        }
+        else
+        {
+            card.className = "carousel-item";
+        }
+        card.innerHTML= 
+        `
+        <div class="row w-100 g-5 ">
+         <div class ="col-12 ">
+            <span class="d-flex justify-content-between w-100">
+            <span><strong>${game.marker}</strong> ${game.opponent}</span>
+            <span>${game.date}</span>
+            </span>
+        </div>
+        
+        <div class="col-12 d-flex justify-content-center ms-4">
+            <img src=${game.logo} height="130">
+
+        </div>
+        
+
+    </div>
+
+        `;
+
+        carousel.appendChild(card);
+        count ++;
+
+
+    }
+    );
+
+
+}
+
+
+function renderPreviousGames()
+{
+    const carousel = document.querySelector("#carouselRecentGames .carousel-inner");
+    carousel.innerHTML = "";
+
+    let count = 0;
+    previousGames.forEach(game => {
+        const card = document.createElement("div");
+        if (count === 0)
+        {
+             card.className = "carousel-item active";
+
+        }
+        else
+        {
+            card.className = "carousel-item";
+        }
+        card.innerHTML= 
+        `
+        <div class="row w-100 g-5 ">
+         <div class ="col-12 ">
+            <span class="d-flex justify-content-between w-100">
+            <span><strong>${game.marker}</strong> ${game.opponent}</span>
+            <span><strong>${game.result}</strong></span>
+            <span>${game.date}</span>
+            </span>
+        </div>
+        
+        <div class="col-12 d-flex justify-content-center ms-4">
+            <img src=${game.logo} height="130">
+
+        </div>
+        
+
+    </div>
+
+        `;
+        carousel.appendChild(card);
+        count ++;
+
+        
+    });
+
+    
+
+}
 document.addEventListener("DOMContentLoaded", () => {
     loadBasketballData();
-    renderRoster();
+    
 
     
 });
