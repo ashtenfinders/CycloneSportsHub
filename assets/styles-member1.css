@@ -171,5 +171,14 @@ main {
 
     
 }
+.schedule
+{
+    
+    background-color: var(--light-gray);
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: var(--shadow-soft);
+
+}
 
 

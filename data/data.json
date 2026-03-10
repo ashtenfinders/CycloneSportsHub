@@ -409,7 +409,240 @@
       
     }
 
+  ],
+
+  
+  "previousGames": [
+    {
+      "marker": "vs",
+      "opponent": "Fairleigh Dickinson",
+      "date": "Nov 3 2025",
+      "result": "W 88-50",
+      "logo": "../assets/images/FDU.png"
+    },
+    {
+      "marker": "vs",
+      "opponent": "Grambling State",
+      "date": "Nov 6 2025",
+      "result": "W 102-62",
+      "logo": "../assets/images/GramblingState.png"
+    },
+    {
+      "marker": "@",
+      "opponent": "Mississippi State",
+      "date": "Nov 10 2025",
+      "result": "W 96-80",
+      "logo": "../assets/images/MississippiState.png"
+    },
+    {
+      "marker": "vs",
+      "opponent": "Stonehill",
+      "date": "Nov 17 2025",
+      "result": "W 96-57",
+      "logo": "../assets/images/stonehill.png"
+    },
+    {
+      "marker": "vs",
+      "opponent": "St. John's",
+      "date": "Nov 24 2025",
+      "result": "W 83-82",
+      "logo": "../assets/images/stjohns.png"
+    },
+    {
+      "marker": "vs",
+      "opponent": "Creighton",
+      "date": "Nov 25 2025",
+      "result": "W 78-60",
+      "logo": "../assets/images/creighton.png"
+    },
+    {
+      "marker": "vs",
+      "opponent": "Syracuse",
+      "date": "Nov 26 2025",
+      "result": "W 95-64",
+      "logo": "../assets/images/syracuse.png"
+    },
+    {
+      "marker": "vs",
+      "opponent": "Alcorn State",
+      "date": "Dec 3 2025",
+      "result": "W 132-68",
+      "logo": "../assets/images/alcornstate.png"
+    },
+    {
+      "marker": "@",
+      "opponent": "Purdue",
+      "date": "Dec 6 2025",
+      "result": "W 81-58",
+      "logo": "../assets/images/purdue.png"
+    },
+    {
+      "marker": "vs",
+      "opponent": "Iowa",
+      "date": "Dec 11 2025",
+      "result": "W 66-62",
+      "logo": "../assets/images/IOWA.png"
+    },
+    {
+      "marker": "vs",
+      "opponent": "Eastern Illinois",
+      "date": "Dec 14 2025",
+      "result": "W 78-53",
+      "logo": "../assets/imageseastillinois.svg"
+    },
+    {
+      "marker": "vs",
+      "opponent": "Long Beach State",
+      "date": "Dec 21 2025",
+      "result": "W 91-60",
+      "logo": "../assets/images/longbeach.svg"
+    },
+    {
+      "marker": "vs",
+      "opponent": "Houston Christian",
+      "date": "Dec 29 2025",
+      "result": "W 89-61",
+      "logo": "../assets/images/houstonch.png"
+    },
+    {
+      "marker": "vs",
+      "opponent": "West Virginia",
+      "date": "Jan 2 2026",
+      "result": "W 80-59",
+      "logo": "../assets/images/westvirginia.png"
+    },
+    {
+      "marker": "@",
+      "opponent": "Baylor",
+      "date": "Jan 7 2026",
+      "result": "W 70-60",
+      "logo": "../assets/images/Baylor.png"
+    },
+    {
+      "marker": "vs",
+      "opponent": "Oklahoma State",
+      "date": "Jan 10 2026",
+      "result": "W 83-71",
+      "logo": "../assets/images/OklahomaState.png"
+    },
+    {
+      "marker": "@",
+      "opponent": "Kansas",
+      "date": "Jan 13 2026",
+      "result": "L 63-84",
+      "logo": "../assets/images/kansas.png"
+    },
+    {
+      "marker": "@",
+      "opponent": "Cincinnati",
+      "date": "Jan 17 2026",
+      "result": "L 70-79",
+      "logo": "../assets/images/cincinatti.png"
+    },
+    {
+      "marker": "vs",
+      "opponent": "UCF",
+      "date": "Jan 20 2026",
+      "result": "W 87-57",
+      "logo": "../assets/images/UCF.svg"
+    },
+    {
+      "marker": "@",
+      "opponent": "Oklahoma State",
+      "date": "Jan 24 2026",
+      "result": "W 84-71",
+      "logo": "../assets/images/OklahomaState.png"
+    },
+    {
+      "marker": "vs",
+      "opponent": "Colorado",
+      "date": "Jan 29 2026",
+      "result": "W 97-67",
+      "logo": "../assets/images/colorado.svg"
+    },
+    {
+      "marker": "@",
+      "opponent": "Kansas State",
+      "date": "Feb 1 2026",
+      "result": "W 95-61",
+      "logo": "../assets/images/KansasState.png"
+    },
+    {
+      "marker": "vs",
+      "opponent": "Baylor",
+      "date": "Feb 7 2026",
+      "result": "W 72-69",
+      "logo": "../assets/images/Baylor.png"
+    },
+    {
+      "marker": "@",
+      "opponent": "TCU",
+      "date": "Feb 10 2026",
+      "result": "L 55-62",
+      "logo": "../assets/images/tcu.png"
+    },
+    {
+      "marker": "vs",
+      "opponent": "Kansas",
+      "date": "Feb 14 2026",
+      "result": "W 74-56",
+      "logo": "../assets/images/kansas.png"
+    },
+    {
+      "marker": "vs",
+      "opponent": "Houston",
+      "date": "Feb 16 2026",
+      "result": "W 70-67",
+      "logo": "../assets/images/houston.png"
+    },
+    {
+      "marker": "@",
+      "opponent": "BYU",
+      "date": "Feb 21 2026",
+      "result": "L 69-79",
+      "logo": "../assets/images/BYU.png"
+    },
+    {
+      "marker": "@",
+      "opponent": "Utah",
+      "date": "Feb 24 2026",
+      "result": "TBD",
+      "logo": "../assets/images/UTAH.svg"
+    },
+    {
+      "marker": "vs",
+      "opponent": "Texas Tech",
+      "date": "Feb 28 2026",
+      "result": "L 73-82",
+      "logo": "../assets/images/texastech.png"
+    },
+    {
+      "marker": "@",
+      "opponent": "Arizona",
+      "date": "March 2 2026",
+      "result": "L 57-73",
+      "logo": "../assets/images/Arizona.png"
+    },
+    {
+      "marker": "vs",
+      "opponent": "Arizona State",
+      "date": "March 7 2026",
+      "result": "W 86-65",
+      "logo": "../assets/images/arizonastate.png"
+    }
+  ],
+
+  "upcomingGames": [
+    {
+      "marker": "vs",
+      "opponent": "TBD",
+      "date": "March 11th 2026",
+      "logo": "./assets/images/icons/FAQ-icon.svg"
+    }
   ]
+
+  
+  
 
 
 
