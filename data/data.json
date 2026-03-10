@@ -268,6 +268,29 @@
     "question": "Who made this website?",
     "answer": "The Team Information page includes the authors, bios, and project details for the members who worked on the site."
   }
+], 
+
+"authors":
+[
+  {
+    "name":"Ashten Finders",
+    "description": "Hello, I am Ashten. I am a student at Iowa State University studying Computer Science. I plan to graduate next year in 2027.",
+    "email": "afinders@iastate.edu",
+    "photo": "../assets/images/team-ashten.jpg"
+
+
+
+
+  },
+  {
+    "name": "John Malloy",
+    "description": "Hello I am John. I attend Iowa State University and am a programmer. As you can see I also like Golf.",
+    "email": "jpmalloy@iastate.edu",
+    "photo":"../assets/images/team-john.jpg"
+  }
+
+
 ]
+
 
 }
