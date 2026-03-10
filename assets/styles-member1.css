@@ -224,3 +224,7 @@ main {
 .sport-card:hover h2 {
     color: var(--cyclone-gold);
 }
+.product-card img {
+height: 450px; 
+object-fit: cover;
+}
