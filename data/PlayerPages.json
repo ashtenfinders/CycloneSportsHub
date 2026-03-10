@@ -1,0 +1,146 @@
+{
+"players": {
+  "raynor": {
+    "name": "Jaylen Raynor",
+    "position": "Quarterback",
+    "year": "Junior",
+    "hometown": "Kernersville, North Carolina",
+    "image": "../assets/images/JaylenRaynor.png",
+    "seasonSummary": {
+      "title": "2025 Season Stats",
+      "yards": "3,361",
+      "td": "19",
+      "int": "11",
+      "qbr": "48.5",
+      "yardsRank": "20th",
+      "tdRank": "Tied-44th",
+      "intRank": "Tied-113th",
+      "qbrRank": "104th"
+    },
+    "seasonStats": [
+      {
+        "year": "2025",
+        "cmp": "333",
+        "att": "501",
+        "cmpPercent": "66.5",
+        "yds": "3,361",
+        "avg": "6.7",
+        "td": "19",
+        "int": "11",
+        "lng": "71",
+        "sack": "29",
+        "rtg": "130.9"
+      },
+      {
+        "year": "2024",
+        "cmp": "259",
+        "att": "420",
+        "cmpPercent": "61.7",
+        "yds": "2,783",
+        "avg": "6.6",
+        "td": "16",
+        "int": "10",
+        "lng": "79",
+        "sack": "31",
+        "rtg": "125.1"
+      },
+      {
+        "year": "2023",
+        "cmp": "166",
+        "att": "285",
+        "cmpPercent": "58.2",
+        "yds": "2,550",
+        "avg": "8.9",
+        "td": "17",
+        "int": "7",
+        "lng": "68",
+        "sack": "25",
+        "rtg": "148.2"
+      }
+    ],
+    "lastGames": [
+      {
+        "date": "Sat 11/1",
+        "opp": "TROY",
+        "result": "W 23-10",
+        "cmp": "21",
+        "att": "29",
+        "yds": "247",
+        "cmpPercent": "72.4",
+        "avg": "8.5",
+        "td": "2",
+        "int": "0",
+        "lng": "51",
+        "sack": "0",
+        "rtg": "166.7",
+        "qbr": "71.0"
+      },
+      {
+        "date": "Sat 11/8",
+        "opp": "USM",
+        "result": "L 27-21",
+        "cmp": "37",
+        "att": "48",
+        "yds": "331",
+        "cmpPercent": "77.1",
+        "avg": "6.9",
+        "td": "2",
+        "int": "4",
+        "lng": "55",
+        "sack": "1",
+        "rtg": "132.1",
+        "qbr": "53.7"
+      },
+      {
+        "date": "Thu 11/20",
+        "opp": "UL",
+        "result": "L 34-30",
+        "cmp": "25",
+        "att": "43",
+        "yds": "256",
+        "cmpPercent": "58.1",
+        "avg": "6.0",
+        "td": "0",
+        "int": "0",
+        "lng": "28",
+        "sack": "1",
+        "rtg": "108.1",
+        "qbr": "40.7"
+      },
+      {
+        "date": "Sat 11/29",
+        "opp": "APP",
+        "result": "W 30-29",
+        "cmp": "32",
+        "att": "47",
+        "yds": "363",
+        "cmpPercent": "68.1",
+        "avg": "7.7",
+        "td": "3",
+        "int": "1",
+        "lng": "43",
+        "sack": "3",
+        "rtg": "149.8",
+        "qbr": "59.0"
+      },
+      {
+        "date": "Thu 12/18",
+        "opp": "MOST",
+        "result": "W 34-28",
+        "cmp": "17",
+        "att": "31",
+        "yds": "288",
+        "cmpPercent": "54.8",
+        "avg": "9.3",
+        "td": "3",
+        "int": "0",
+        "lng": "71",
+        "sack": "2",
+        "rtg": "164.8",
+        "qbr": "73.3"
+      }
+    ]
+  }
+}
+
+}

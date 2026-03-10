@@ -528,4 +528,224 @@ main {
     .stat-card h3 {
         font-size: 1.7rem;
     }
+
+
+}
+
+.player-page {
+    min-height: 100vh;
+    padding-bottom: 40px;
+}
+
+.player-hero {
+    background: linear-gradient(rgba(200, 16, 46, 0.92), rgba(200, 16, 46, 0.92));
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.player-hero h1 {
+    font-size: 2.7rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.player-hero p {
+    font-size: 1.1rem;
+    margin-bottom: 0;
+}
+
+.player-profile-card,
+.player-summary-card {
+    background-color: white;
+    border-radius: 18px;
+    box-shadow: var(--shadow-soft);
+    padding: 24px;
+}
+
+.player-profile-image {
+    width: 100%;
+    max-width: 320px;
+    height: auto;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 16px;
+    display: block;
+    margin: 0 auto;
+}
+
+.player-profile-card h2 {
+    color: var(--cyclone-red);
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.player-profile-card p {
+    margin-bottom: 10px;
+    font-size: 1.05rem;
+}
+
+.player-summary-title {
+    background-color: var(--cyclone-red);
+    color: white;
+    text-align: center;
+    font-weight: 700;
+    font-size: 2rem;
+    border-radius: 14px 14px 0 0;
+    margin: -24px -24px 24px -24px;
+    padding: 14px 16px;
+}
+
+.player-summary-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    text-align: center;
+}
+
+.player-summary-stat {
+    padding: 10px;
+}
+
+.player-summary-label {
+    font-size: 1.8rem;
+    color: #666;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+.player-summary-value {
+    font-size: 4rem;
+    font-weight: 700;
+    color: #333;
+    line-height: 1;
+}
+
+.player-summary-rank {
+    margin-top: 8px;
+    font-size: 1.7rem;
+    color: #666;
+}
+
+.player-table-wrapper {
+    width: 100%;
+    background-color: white;
+    border-radius: 18px;
+    box-shadow: var(--shadow-soft);
+    overflow: hidden;
+}
+
+.player-stats-table {
+    width: 100%;
+    margin-bottom: 0;
+}
+
+.player-stats-table thead th {
+    background-color: var(--cyclone-red);
+    color: white;
+    border: none;
+    padding: 14px 12px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.player-stats-table tbody td {
+    padding: 14px 12px;
+    border-color: #e5e5e5;
+    white-space: nowrap;
+}
+
+.player-stats-table tbody tr:nth-child(even) {
+    background-color: #fafafa;
+}
+
+.player-stats-table tbody tr:hover {
+    background-color: #fff6db;
+}
+
+@media (max-width: 992px) {
+    .player-summary-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .player-hero {
+        padding: 60px 15px;
+    }
+
+    .player-hero h1 {
+        font-size: 2rem;
+    }
+
+    .player-hero p {
+        font-size: 1rem;
+    }
+
+    .player-profile-card,
+    .player-summary-card {
+        padding: 18px;
+    }
+
+    .player-summary-title {
+        margin: -18px -18px 18px -18px;
+        font-size: 1.5rem;
+    }
+
+    .player-summary-label {
+        font-size: 1.2rem;
+    }
+
+    .player-summary-value {
+        font-size: 2.6rem;
+    }
+
+    .player-summary-rank {
+        font-size: 1.1rem;
+    }
+
+    .player-stats-table thead th,
+    .player-stats-table tbody td {
+        font-size: 0.9rem;
+        padding: 10px 8px;
+    }
+
+    .player-link,
+    .player-link:visited,
+    .player-link:active {
+    color: inherit !important;
+    text-decoration: none !important;
+    font-weight: inherit;
+}
+
+    .player-card .player-link,
+    .player-card .player-link:visited,
+    .player-card .player-link:active {
+    color: var(--cyclone-red) !important;
+    font-weight: 700;
+}
+
+    .roster-name-cell .player-link,
+    .roster-name-cell .player-link:visited,
+    .roster-name-cell .player-link:active {
+    color: inherit !important;
+    font-weight: 700;
+}
+
+    .player-link:hover,
+    .player-link:focus {
+    color: var(--cyclone-gold) !important;
+    text-decoration: none !important;
+}   
+}
+
+@media (max-width: 576px) {
+    .player-summary-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .player-summary-value {
+        font-size: 2.2rem;
+    }
 }

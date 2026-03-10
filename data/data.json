@@ -4,6 +4,7 @@
     "featuredPlayers": [
       {
         "name": "Jaylen Raynor",
+        "playerId": "raynor",
         "position": "Quarterback",
         "year": "Junior",
         "hometown": "Kernersville, North Carolina",
@@ -205,7 +206,7 @@
   { "number": "0", "name": "Cameron Pettaway", "lastName": "Pettaway", "position": "RB", "height": "5-10", "weight": "175", "year": "So.", "hometown": "Farmington Hills, Mich." },
   { "number": "70", "name": "Gavin Proudfoot", "lastName": "Proudfoot", "position": "OL", "height": "6-7", "weight": "300", "year": "Sr.", "hometown": "Dresbach, Minn." },
   { "number": "90", "name": "Jareb Ramos", "lastName": "Ramos", "position": "DT", "height": "6-4", "weight": "287", "year": "Sr.", "hometown": "Centennial, Colo." },
-  { "number": "1", "name": "Jaylen Raynor", "lastName": "Raynor", "position": "QB", "height": "6-0", "weight": "202", "year": "Sr.", "hometown": "Winston-Salem, N.C.", "image": "../assets/images/JaylenRaynor.png" },
+  { "number": "1", "name": "Jaylen Raynor", "playerId": "raynor", "lastName": "Raynor", "position": "QB", "height": "6-0", "weight": "202", "year": "Sr.", "hometown": "Winston-Salem, N.C.", "image": "../assets/images/JaylenRaynor.png" },
   { "number": "23", "name": "Carson Robbins", "lastName": "Robbins", "position": "WR", "height": "6-0", "weight": "195", "year": "So.", "hometown": "Altoona, Iowa" },
   { "number": "85", "name": "Keaton Roskop", "lastName": "Roskop", "position": "TE", "height": "6-3", "weight": "240", "year": "So.", "hometown": "Cedar Rapids, Iowa" },
   { "number": "33", "name": "Damarius Russell", "lastName": "Russell", "position": "S", "height": "5-11", "weight": "183", "year": "Fr.", "hometown": "Waseca, Minn." },

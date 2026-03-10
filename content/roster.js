@@ -34,16 +34,20 @@ function renderRoster(data) {
     data.forEach((player) => {
         const row = document.createElement("tr");
 
+        const playerName = player.playerId
+            ? `<a href="player.html?id=${player.playerId}" class="player-link">${player.name}</a>`
+            : player.name;
+
         const nameCell = player.image
             ? `
                 <div class="roster-name-cell">
                     <img src="${player.image}" alt="${player.name}" class="roster-player-image">
-                    <span>${player.name}</span>
+                    <span>${playerName}</span>
                 </div>
             `
             : `
                 <div class="roster-name-cell">
-                    <span>${player.name}</span>
+                    <span>${playerName}</span>
                 </div>
             `;
 
