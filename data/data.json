@@ -274,7 +274,26 @@
 [
   
 
-]
+],
+
+"home":
+{
+  "featuredGameVideo" :
+    {
+        "title": "Game Of The Week",
+        "date": "March 7th 2026",
+        "youtubeId": "33UVtkkPoCA", 
+        "thumbnail": "https://img.youtube.com/vi/33UVtkkPoCA/0.jpg"
+    }
+
+
+}
+
+
+
+
+
+
 
 
 
