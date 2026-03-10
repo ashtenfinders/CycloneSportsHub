@@ -27,10 +27,14 @@ function renderPlayers() {
         const playerCard = document.createElement("div");
         playerCard.className = "col-md-6 col-lg-3";
 
+        const playerName = player.playerId
+            ? `<a href="player.html?id=${player.playerId}" class="player-link">${player.name}</a>`
+            : player.name;
+
         playerCard.innerHTML = `
             <div class="player-card h-100">
                 <div class="player-card-top">
-                    <h3>${player.name}</h3>
+                    <h3>${playerName}</h3>
                     <img src="${player.image}" alt="${player.name}" class="player-image">
                 </div>
                 <p><strong>Position:</strong> ${player.position}</p>
@@ -79,7 +83,9 @@ function renderSchedule() {
         scheduleList.appendChild(row);
     });
 
-    toggleBtn.textContent = showAllGames ? "Show Less" : "See More";
+    if (toggleBtn) {
+        toggleBtn.textContent = showAllGames ? "Show Less" : "See More";
+    }
 }
 
 document.addEventListener("DOMContentLoaded", () => {
