@@ -268,6 +268,141 @@
     "question": "Who made this website?",
     "answer": "The Team Information page includes the authors, bios, and project details for the members who worked on the site."
   }
-]
+],
+
+"basketball":
+{
+  "currentPerformance":
+  {
+    "conf": "12-6",
+    "overall": "25-6",
+    "home": "16-1",
+    "away": "5-5", 
+    "rank": "7th"
+    
+
+
+  },
+
+  "teamStats":
+  {
+    "teamTotalPoints": "81.8",
+    "teamFreeThrow": "68.0%", 
+    "teamThreePoint": "38.3%",
+    "teamFieldGoal": "48.8%"
+
+  }, 
+  "roster":
+  [
+  
+    {
+      "number": 1,
+      "name": "Jamarion Batemon",
+      "position": "G",
+      "height": "6'3\"",
+      "class": "FR"
+    },
+    {
+      "number": 23,
+      "name": "Blake Buchanan",
+      "position": "F",
+      "height": "6'10\"",
+      "class": "JR"
+    },
+    {
+      "number": 0,
+      "name": "Nate Heise",
+      "position": "G",
+      "height": "6'5\"",
+      "class": "SR"
+    },
+    {
+      "number": 5,
+      "name": "Joshua Jefferson",
+      "position": "F",
+      "height": "6'9\"",
+      "class": "SR"
+    },
+    {
+      "number": 13,
+      "name": "Cade Kelderman",
+      "position": "G",
+      "height": "6'1\"",
+      "class": "JR"
+    },
+    {
+      "number": 3,
+      "name": "Tamin Lipsey",
+      "position": "G",
+      "height": "6'1\"",
+      "class": "SR"
+    },
+    {
+      "number": 55,
+      "name": "Xzavion Mitchell",
+      "position": "F",
+      "height": "6'6\"",
+      "class": "FR"
+    },
+    {
+      "number": 22,
+      "name": "Milan Momcilovic",
+      "position": "F",
+      "height": "6'8\"",
+      "class": "JR"
+    },
+    {
+      "number": 4,
+      "name": "Eric Mulder",
+      "position": "F",
+      "height": "6'9\"",
+      "class": "SR"
+    },
+    {
+      "number": 11,
+      "name": "Dominick Nelson",
+      "position": "G",
+      "height": "6'5\"",
+      "class": "SR"
+    },
+    {
+      "number": 21,
+      "name": "Dominykas Pleta",
+      "position": "F",
+      "height": "6'11\"",
+      "class": "FR"
+    },
+    {
+      "number": 7,
+      "name": "Anthony Rise",
+      "position": "G",
+      "height": "6'0\"",
+      "class": "FR"
+    },
+    {
+      "number": 27,
+      "name": "Killyan Toure",
+      "position": "G",
+      "height": "6'3\"",
+      "class": "FR"
+    },
+    {
+      "number": 2,
+      "name": "Mason Williams",
+      "position": "G",
+      "height": "6'5\"",
+      "class": "JR"
+      
+    }
+
+  ]
+
+
+
+  
+
+  
+
+}
 
 }
