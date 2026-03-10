@@ -36,7 +36,7 @@
             <div class="collapse navbar-collapse gap-lg-2" id="navbarSupportedContent">
                 <ul class="navbar-nav ms-auto gap-lg-4">
                     <li class="nav-item">
-                        <a class="nav-link text-white" href="">
+                        <a class="nav-link text-white" href="./content/page3.html">
                             <span
                                 style="background-image:url(./assets/images/icons/basketball-icon.svg);"
                                 class="icon"
@@ -94,7 +94,7 @@
                 <div class="col-lg-6 d-flex align-items-center">
                     
                     <div class="w-100">
-                    <h2>Upcoming Games</h2>
+                    <h2>Upcoming Events</h2>
 
                     <div id="carouselRecentGames" class="carousel slide">
                         <!--
@@ -144,10 +144,10 @@
             </div>
         </section>
 
-
+    
          <section class="container my-5">
             
-            <div class="row g-5" id="sportsContainer">
+            <div class="row g-5 my-5" id="sportsContainer">
 
             </div>
 
@@ -155,104 +155,22 @@
             </div>
         </section>
 
-        <section class = "container">
 
-             <div class="row my-5">
-                <div class="col-lg-6">
-                     <h3>Featured Game of The Week</h3>
-                     <div id="carouselFeaturedGames" class="carousel slide">
-                        <div class="carousel-indicators">
-                            <button type="button" data-bs-target="#carouselFeaturedGames" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
-                            <button type="button" data-bs-target="#carouselFeaturedGames" data-bs-slide-to="1" aria-label="Slide 2"></button>
-                            <button type="button" data-bs-target="#carouselFeaturedGames" data-bs-slide-to="2" aria-label="Slide 3"></button>
-                        </div>
-
-                        <div class="carousel-inner">
-                            <div class="carousel-item active">
-                                <div class="d-flex justify-content-center align-items-center">
-                                    <img src="./assets/images/icons/FAQ-icon.svg" alt="FAQ" width="150">
-                                    </div>
-                                </div>
-
-                            <div class="carousel-item">
-                                <div class="d-flex justify-content-center align-items-center">
-                                    <img src="./assets/images/icons/basketball-icon.svg" alt="Basketball" width="150">
-                                    </div>
-                                </div>
-
-                            <div class="carousel-item">
-                                <div class="d-flex justify-content-center align-items-center">
-                                    <img src="./assets/images/icons/football-icon.svg" alt="Football" width="150">
-                                </div>
-                            </div>
-                        </div>
-                        
-                        <button class="carousel-control-prev" type="button" data-bs-target="#carouselFeaturedGames" data-bs-slide="prev">
-                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                            <span class="visually-hidden">Previous</span>
-                        </button>
-                        <button class="carousel-control-next" type="button" data-bs-target="#carouselFeaturedGames" data-bs-slide="next">
-                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                            <span class="visually-hidden">Next</span>
-                        </button>
-                    </div>
-
-                </div>
-                <div class="col-lg-6">
-                    <h3>Upcoming Games</h3>
-
-                    <div id="carouselRecentGames" class="carousel slide">
-                        <div class="carousel-indicators">
-                            <button type="button" data-bs-target="#carouselRecentGames" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
-                            <button type="button" data-bs-target="#carouselRecentGames" data-bs-slide-to="1" aria-label="Slide 2"></button>
-                            <button type="button" data-bs-target="#carouselRecentGames" data-bs-slide-to="2" aria-label="Slide 3"></button>
-                        </div>
-
-                        <div class="carousel-inner">
-                            <div class="carousel-item active">
-                                <div class="d-flex justify-content-center align-items-center">
-                                    <img src="./assets/images/icons/FAQ-icon.svg" alt="FAQ" width="150">
-                                    </div>
-                                </div>
-
-                            <div class="carousel-item">
-                                <div class="d-flex justify-content-center align-items-center">
-                                    <img src="./assets/images/icons/basketball-icon.svg" alt="Basketball" width="150">
-                                    </div>
-                                </div>
-
-                            <div class="carousel-item">
-                                <div class="d-flex justify-content-center align-items-center">
-                                    <img src="./assets/images/icons/football-icon.svg" alt="Football" width="150">
-                                </div>
-                            </div>
-                        </div>
-                        
-                        <button class="carousel-control-prev" type="button" data-bs-target="#carouselRecentGames" data-bs-slide="prev">
-                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                            <span class="visually-hidden">Previous</span>
-                        </button>
-                        <button class="carousel-control-next" type="button" data-bs-target="#carouselRecentGames" data-bs-slide="next">
-                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                            <span class="visually-hidden">Next</span>
-                        </button>
-                    </div>
-
-
-                </div>
-               
+        <!-- Modal -->
+        <div class="modal fade" id="modal" tabindex="-1" aria-labelledby="modal" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+            <div class="modal-header">
+                <h1 class="modal-title fs-5" id="exampleModalLabel">Coming Soon!</h1>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
             </div>
-
-        </section>
-
-
-
-
-
-        
-
-
-
+            
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            </div>
+            </div>
+        </div>
+        </div>
 
         
     </main>

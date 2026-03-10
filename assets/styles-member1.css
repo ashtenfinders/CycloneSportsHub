@@ -164,6 +164,10 @@ main {
     color: white;
     border-radius: 20px;
 }
+.sport-card:hover h2 
+{
+    color: var(--cyclone-gold);
+}
 
 
 

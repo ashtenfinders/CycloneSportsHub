@@ -55,7 +55,7 @@ function renderUpcomingGames()
     upcomingGames.forEach((game) =>
     {
         const carouselCard = document.createElement("div");
-        if (count == 0)
+        if (count === 0)
         {
             carouselCard.className = "carousel-item active";
         }
@@ -95,6 +95,7 @@ function renderSports()
     {
         const sportCard = document.createElement("button");
         sportCard.className = "card-button h-100 col-md-6 col-lg-3";
+        sportCard.id = sport.id;
         sportCard.style.background = `linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.4)),url('${sport.image}')`;
         sportCard.style.backgroundSize = "cover";
         sportCard.style.backgroundPosition = "center";
@@ -107,6 +108,25 @@ function renderSports()
         </div>
         `;
 
+        sportCard.addEventListener("click", () => {
+
+        if (sport.id === "mbasketball") {
+            window.location.href = "./content/basketball.html";
+        }
+
+        if (sport.id === "football") {
+            window.location.href = "./content/football.html";
+        }
+        else
+        {
+            sportCard.setAttribute("data-bs-toggle", "modal");
+            sportCard.setAttribute("data-bs-target", "#modal");
+            sportCard.click();
+
+        }
+
+        });
+
         sportContainer.appendChild(sportCard);
 
     })
@@ -116,7 +136,6 @@ function renderSports()
 
 document.addEventListener("DOMContentLoaded", () => {
     loadHomePageData();
-
 
 });
 
